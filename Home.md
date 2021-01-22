@@ -1,0 +1,1 @@
+Welcome to my BCB420 wiki. I will use this for my journal throughout the course.
